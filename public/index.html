@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playwright Test Page</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+        #message { margin-top: 20px; font-weight: bold; color: green; }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Playwright Test</h1>
+    <p>This is a sample page to test with Playwright.</p>
+    <button id="clickMe">Click Me!</button>
+    <div id="message"></div>
+
+    <script>
+        document.getElementById('clickMe').addEventListener('click', () => {
+            document.getElementById('message').textContent = 'Button Clicked!';
+        });
+    </script>
+</body>
+</html>
